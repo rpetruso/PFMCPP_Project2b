@@ -227,7 +227,7 @@ int main()
     //2)
     auto isCarRented = rentACar(60, 0);
     //3)
-    float carSpeed = getCarSpeed(30, 60, 40);
+    int carSpeed = getCarSpeed(30, 60, 40);
     //4)
     float quotient = divide(3.14f, 2.f);
     //5)
@@ -255,3 +255,4 @@ int main()
     std::cout << "good to go!" << std::endl;
     return 0;    
 }
+
