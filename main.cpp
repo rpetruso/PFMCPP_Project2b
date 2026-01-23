@@ -78,22 +78,7 @@ void variableDeclarations()
     double dd = 8;
     double ee = 15;
 
-    ignoreUnused(number); //passing each variable declared to the ignoreUnused() function
-    ignoreUnused(name);
-    ignoreUnused(fish);
-    ignoreUnused(letter);
-    ignoreUnused(x);
-    ignoreUnused(y);
-    ignoreUnused(z);
-    ignoreUnused(isTrue);
-    ignoreUnused(gateOpen);
-    ignoreUnused(computerOn);
-    ignoreUnused(pi);
-    ignoreUnused(a);
-    ignoreUnused(b);
-    ignoreUnused(cc);
-    ignoreUnused(dd);
-    ignoreUnused(ee);
+    ignoreUnused(number, name, fish, letter, x, y, z, isTrue, gateOpen, computerOn, pi, a, b, cc, dd, ee); //passing each variable declared to the ignoreUnused() function
 }
 
 /*
@@ -243,15 +228,7 @@ int main()
     //10)
 
 
-    ignoreUnused(carRented);
-    ignoreUnused(isCarDriving);
-    ignoreUnused(isCarRented);
-    ignoreUnused(carSpeed);
-    ignoreUnused(quotient);
-    ignoreUnused(product);
-    ignoreUnused(flies);
-    ignoreUnused(average);
-    ignoreUnused(numberOfSuits);
+    ignoreUnused(carRented, isCarDriving, isCarRented, carSpeed, quotient, product, flies, average, numberOfSuits);
     std::cout << "good to go!" << std::endl;
     return 0;    
 }
